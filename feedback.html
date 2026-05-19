@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - BookLand</title>
+    <link rel="stylesheet" href="3.1.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h2>BookLand</h2>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="info.html">Информация</a>
+        <a href="feedback.html">Контакты</a>
+        <a href="#">Корзина</a>
+    </nav>
+    <form>
+        <input type="text" placeholder="Поиск книги">
+        <button type="submit">Найти</button>
+    </form>
+</header>
+
+<main class="feedback-page">
+    <h1>Обратная связь</h1>
+
+    <div class="feedback">
+        <form class="feedback__form" action="#">
+
+            <div class="feedback__field">
+                <label class="feedback__label" for="fb-name">Имя</label>
+                <input class="feedback__input" type="text" id="fb-name" name="name" placeholder="Ваше имя">
+            </div>
+
+            <div class="feedback__field">
+                <label class="feedback__label" for="fb-email">Email</label>
+                <input class="feedback__input" type="email" id="fb-email" name="email" placeholder="example@mail.ru">
+            </div>
+
+            <div class="feedback__field">
+                <label class="feedback__label" for="fb-tel">Телефон</label>
+                <input class="feedback__input" type="tel" id="fb-tel" name="tel" placeholder="+7 (999) 999-99-99">
+            </div>
+
+            <div class="feedback__field">
+                <label class="feedback__label" for="fb-topic">Тема сообщения</label>
+                <select class="feedback__select" id="fb-topic" name="topic">
+                    <option>Вопрос о товаре</option>
+                    <option>Проблема с заказом</option>
+                    <option>Доставка</option>
+                    <option>Другое</option>
+                </select>
+            </div>
+
+            <div class="feedback__field">
+                <label class="feedback__label" for="fb-message">Сообщение</label>
+                <textarea class="feedback__textarea" id="fb-message" name="message" placeholder="Ваше сообщение..."></textarea>
+            </div>
+
+            <button class="feedback__btn" type="submit">Отправить</button>
+
+        </form>
+    </div>
+</main>
+
+<footer>
+    <p><a href="mailto:bookland@mail.ru">boookland@mail.ru</a></p>
+    <p><a href="tel:+79779575869">89779575869</a></p>
+    <p>Site Designed By: Агамирзоева Наиля Фахрудиновна</p>
+    <p>2026 Все права защищены</p>
+</footer>
+
+</body>
+</html>

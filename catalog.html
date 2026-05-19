@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог - BookLand</title>
+    <link rel="stylesheet" href="3.1.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h2>BookLand</h2>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="info.html">Информация</a>
+        <a href="feedback.html">Контакты</a>
+        <a href="#">Корзина</a>
+    </nav>
+    <form>
+        <input type="text" placeholder="Поиск книги">
+        <button type="submit">Найти</button>
+    </form>
+</header>
+
+<main class="catalog-page">
+    <h1>Каталог книг</h1>
+    <form class="filter">
+            <h2>Фильтр</h2>
+            <div class="filter__group">
+                <span class="filter__label">Жанр:</span>
+                <label class="filter__item"><input type="checkbox"> Роман</label>
+                <label class="filter__item"><input type="checkbox"> Классика</label>
+                <label class="filter__item"><input type="checkbox"> Поэзия</label>
+                <label class="filter__item"><input type="checkbox"> Мистика</label>
+            </div>
+
+            <div class="filter__group">
+                <span class="filter__label">Автор:</span>
+                <label class="filter__item"><input type="radio" name="author"> Толстой</label>
+                <label class="filter__item"><input type="radio" name="author"> Достоевский</label>
+                <label class="filter__item"><input type="radio" name="author"> Пушкин</label>
+                <label class="filter__item"><input type="radio" name="author"> Другой</label>
+            </div>
+
+            <div class="filter__group">
+                <span class="filter__label">Сортировка:</span>
+                <select class="filter__select">
+                    <option>По умолчанию</option>
+                    <option>По возрастанию цены</option>
+                    <option>По убыванию цены</option>
+                    <option>По названию</option>
+                </select>
+            </div>
+
+            <button class="filter__btn" type="submit">Применить</button>
+        </form>
+    <div class="catalog-grid">
+        
+        <div class="catalog-card">
+            <img src="Book1.jpg" alt="Гордость и предубеждение">
+            <div class="catalog-card__body">
+                <div class="catalog-card__title">Гордость и предубеждение</div>
+                <div class="catalog-card__desc">Классический английский роман Джейн Остин о любви и нравах.</div>
+                <div class="catalog-card__price">500 ₽</div>
+                <button>Добавить в корзину</button>
+            </div>
+        </div>
+
+        <div class="catalog-card">
+            <img src="Book2.jpeg" alt="Мастер и Маргарита">
+            <div class="catalog-card__body">
+                <div class="catalog-card__title">Мастер и Маргарита</div>
+                <div class="catalog-card__desc">Многослойный роман о мистике, сатире и библейских сюжетах.</div>
+                <div class="catalog-card__price">590 ₽</div>
+                <button>Добавить в корзину</button>
+            </div>
+        </div>
+
+        <div class="catalog-card">
+            <img src="Book3.jpg" alt="Джейн Эйр">
+            <div class="catalog-card__body">
+                <div class="catalog-card__title">Джейн Эйр</div>
+                <div class="catalog-card__desc">Роман о сироте, которая благодаря характеру находит путь к счастью.</div>
+                <div class="catalog-card__price">489 ₽</div>
+                <button>Добавить в корзину</button>
+            </div>
+        </div>
+
+        <div class="catalog-card">
+            <img src="Book4.jpeg" alt="Преступление и наказание">
+            <div class="catalog-card__body">
+                <div class="catalog-card__title">Преступление и наказание</div>
+                <div class="catalog-card__desc">Роман Достоевского о нравственных муках и поиске искупления.</div>
+                <div class="catalog-card__price">430 ₽</div>
+                <button>Добавить в корзину</button>
+            </div>
+        </div>
+
+        <div class="catalog-card">
+            <img src="Book5.webp" alt="Война и мир">
+            <div class="catalog-card__body">
+                <div class="catalog-card__title">Война и мир</div>
+                <div class="catalog-card__desc">Эпический роман Толстого о судьбах людей в эпоху наполеоновских войн.</div>
+                <div class="catalog-card__price">650 ₽</div>
+                <button>Добавить в корзину</button>
+            </div>
+        </div>
+
+        <div class="catalog-card">
+            <img src="Book6.webp" alt="Анна Каренина">
+            <div class="catalog-card__body">
+                <div class="catalog-card__title">Анна Каренина</div>
+                <div class="catalog-card__desc">История о любви, долге и трагическом выборе в светском обществе.</div>
+                <div class="catalog-card__price">520 ₽</div>
+                <button>Добавить в корзину</button>
+            </div>
+        </div>
+
+        <div class="catalog-card">
+            <img src="Book7.jpeg" alt="Мёртвые души">
+            <div class="catalog-card__body">
+                <div class="catalog-card__title">Мёртвые души</div>
+                <div class="catalog-card__desc">Поэма Гоголя о похождениях авантюриста Чичикова в провинциальной России.</div>
+                <div class="catalog-card__price">380 ₽</div>
+                <button>Добавить в корзину</button>
+            </div>
+        </div>
+
+        <div class="catalog-card">
+            <img src="Book8.jpeg" alt="Идиот">
+            <div class="catalog-card__body">
+                <div class="catalog-card__title">Идиот</div>
+                <div class="catalog-card__desc">Роман о чистом и добром человеке в жестоком мире.</div>
+                <div class="catalog-card__price">460 ₽</div>
+                <button>Добавить в корзину</button>
+            </div>
+        </div>
+
+        <div class="catalog-card">
+            <img src="Book9.jpeg" alt="Отцы и дети">
+            <div class="catalog-card__body">
+                <div class="catalog-card__title">Отцы и дети</div>
+                <div class="catalog-card__desc">Роман Тургенева о конфликте поколений и нигилизме.</div>
+                <div class="catalog-card__price">350 ₽</div>
+                <button>Добавить в корзину</button>
+            </div>
+        </div>
+
+        <div class="catalog-card">
+            <img src="Book10.jpeg" alt="Евгений Онегин">
+            <div class="catalog-card__body">
+                <div class="catalog-card__title">Евгений Онегин</div>
+                <div class="catalog-card__desc">Роман в стихах Пушкина — энциклопедия русской жизни XIX века.</div>
+                <div class="catalog-card__price">320 ₽</div>
+                <button>Добавить в корзину</button>
+            </div>
+        </div>
+
+    </div>
+    
+</main>
+
+<footer>
+    <p><a href="mailto:bookland@mail.ru">boookland@mail.ru </a></p>
+    <p><a href="tel:+79779575869">89779575869</a></p>
+    <p>Site Designed By: Агамирзоева Наиля Фахрудиновна</p>
+    <p>2026 Все права защищены</p>
+</footer>
+
+</body>
+</html>
